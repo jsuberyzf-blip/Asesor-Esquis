@@ -1,6 +1,6 @@
 # Novedades detectadas (esquís con fijaciones no incluidos en esquis.json)
 
-## Pendientes (revisado el 28/11/2026)
+## Pendientes (revisado el 30/11/2026)
 
 - DYNASTAR Pack de esquí Dynastar Elite 5 + fijaciones Xpress W 11 GW verde para mujer | 482 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/pack-de-esqui-dynastar-elite-5-fijaciones-xpress-w-11-gw-verde-para-mujer/44c67cea-599e-4e1d-ac37-b60044908f61/c9
 - ROSSIGNOL esquí Rossignol Soul 102 + SPX 12 Metrix | 855 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/esqui-rossignol-soul-102-spx-12-metrix/6d0c8057-9f13-4f4e-bfbf-92bed24eaa13/c22
@@ -48,3 +48,6 @@
 - ROSSIGNOL Pack de esquí Rossignol Hero GS Rouge | 1150 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/pack-de-esqui-rossignol-hero-gs-rouge/f2d1075b-b9ae-4366-bd87-83125532184b/c14
 - VÖLKL Pack De Esquís Mantra 88 Demo + Fijaciones Griffon 13 D Hombre | 983 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/pack-de-esquis-mantra-88-demo-fijaciones-griffon-13-d-hombre/fb7fbdfd-3973-4805-84e0-15adc57e6698/c5
 - QUECHUA Esquís alpino con fijaciones Hombre Wedze Boost 900 R | 364,99 € | vendedor: Decathlon | https://www.decathlon.es/es/p/esquis-alpino-con-fijaciones-hombre-wedze-boost-900-r/335155/m8750756
+- ROSSIGNOL Esquí alpino con fijaciones adulto, Rossignol Forza 40°, verde y gris | 330,99 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/esqui-alpino-con-fijaciones-adulto-rossignol-forza-40deg-verde-y-gris/375588/m8974329
+- ROSSIGNOL Pack de Rossignol Hero Pro Multi Event Rojo | 333,99 € | vendedor: ekwip | https://www.decathlon.es/es/p/mp/pack-de-rossignol-hero-pro-multi-event-rojo/16879485-803e-4cd2-b719-b744919ba166/c14
+- DYNASTAR Pack Dynastar Elite 9 + accesorios nx 12 konect gw Rojo Mujer | 683 € | vendedor: Snow Concept | https://www.decathlon.es/es/p/mp/pack-dynastar-elite-9-accesorios-nx-12-konect-gw-rojo-mujer/1c0e94eb-f001-4b0c-ba1f-8f36a84eae13/c14

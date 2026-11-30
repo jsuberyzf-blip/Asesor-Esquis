@@ -217,3 +217,11 @@
 
 ## 28/11/2026
 - RIDE Warpig All Mountain Hombre | 557 € | vendedor: ver ficha | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-warpig-all-mountain-hombre/0a300b47-ce31-4b93-9e7f-86e59f167920/c1
+- (30/11/2026) RAVEN Snowboard Lion | 229,9 € | vendedor: Pyc-Sport EU | https://www.decathlon.es/es/p/mp/snowboard-lion/efd92fe6-b16e-4240-9a9f-222ed6dd153f/c1c4
+- (30/11/2026) RAVEN Snowboard Lion | 229,9 € | vendedor: Pyc-Sport EU | https://www.decathlon.es/es/p/mp/snowboard-lion/d081cd2f-6ad5-4af3-aef5-f2d3d59c200d/c1c251c2
+- (30/11/2026) NITRO SNOWBOARDS Lectra Leaf - Tabla de Snowboard | 399,9 € | vendedor: Hawaiisurf | https://www.decathlon.es/es/p/mp/lectra-leaf-tabla-de-snowboard/4537a0c5-4e0a-492e-8c3d-afd0f92d7803/c255c24
+- (30/11/2026) DOUBLEDECK SNOWBOARDS Unisex Snowboard All-Mountain Turning D2 colores | 729 € | vendedor: DOUBLEDECK snowboards EU | https://www.decathlon.es/es/p/mp/unisex-snowboard-all-mountain-turning-d/19fd87f9-962e-47ff-86cc-d53b91e6efa3/c14c1
+- (30/11/2026) K2 Tabla de snowboard Embassy Rental Wide para hombre | 468 € | vendedor: Snow Concept | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-embassy-rental-wide-para-hombre/3acbd246-e044-4ec8-91b8-50f40a2b73db/c1
+- (30/11/2026) RIDE Tabla De Snowboard Manic Wide All Mountain Hombre | 433 € | vendedor: Snow Concept | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-manic-wide-all-mountain-hombre/7eb6fb04-06be-4746-8054-e5a98b3711a5/c1
+- (30/11/2026) LIB-TECH Tabla de snowboard Lib Tech T.Rice Pro negro para hombre | 736,1 € | vendedor: Sports Lab ES | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-lib-tech-t-rice-pro-negro-para-hombre/cae60f50-d6cc-4131-9072-c9543f0decfa/c1
+- (30/11/2026) NITRO SNOWBOARDS Tablas Snowboard Mujer Nitro Snowboards Lectra Brush | 462,1 € | vendedor: Sports Lab ES | https://www.decathlon.es/es/p/mp/tablas-snowboard-mujer-nitro-snowboards-lectra-brush/d7cb6877-a23c-4ddb-a842-ecf002511ac4/c255
