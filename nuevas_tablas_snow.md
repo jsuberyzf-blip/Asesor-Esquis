@@ -1,13 +1,10 @@
-# Novedades de snow (revisado el 03/11/2026)
+# Novedades de snow (revisado el 02/12/2026)
 
 ## Pendientes de datos (tablas de adulto)
 - Ninguna. Burton Family Tree High Fidelity, Roxy Xoxo, Nidecker Megalight y Rossignol Ultraviolet ya están en Tablas_Snow.json.
 - (04/11/2026) Rossignol One | 636 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-rossignol-one-negra-para-hombre/91bcd069-8a0a-46d3-a408-504ef1107db2/c1
 - (04/11/2026) Rossignol XV Slashimi | 711 € | id a6794d28-2544-462c-8fee-c338b1188549
-- (04/11/2026) Dreamscape Endzone 500 Q Caillat | 149,99 € | id 8872189
-- (04/11/2026) Dreamscape Endzone 500 Brokovich | 149,99 € | id 8735787
 - (04/11/2026) Dreamscape Endzone 500 (otra versión) | 114,99 € | id 8808162
-- (04/11/2026) Dreamscape Endzone 500 amarillo | 229,99 € | id 8996565
 - (05/11/2026) Rossignol Wu-ji | 477 € | https://www.decathlon.es/es/p/mp/snowboard-rossignol-wu-ji-negro/f73e7864-4eeb-4480-a895-683cae608134/c1
 - (05/11/2026) Rossignol Ampage Vol.2 Wide | 357 € | https://www.decathlon.es/es/p/mp/snowboard-rossignol-ampage-vol-2-wide-azul/bb80bead-911a-4cfc-8068-d70b3828f997/c5
 - (05/11/2026) Ride Compact W (mujer) | 464,99 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-para-mujer-ride-compact-w/90646995-8af6-48a3-a968-41cfc1fc2da4/c1
@@ -225,3 +222,14 @@
 - (30/11/2026) RIDE Tabla De Snowboard Manic Wide All Mountain Hombre | 433 € | vendedor: Snow Concept | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-manic-wide-all-mountain-hombre/7eb6fb04-06be-4746-8054-e5a98b3711a5/c1
 - (30/11/2026) LIB-TECH Tabla de snowboard Lib Tech T.Rice Pro negro para hombre | 736,1 € | vendedor: Sports Lab ES | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-lib-tech-t-rice-pro-negro-para-hombre/cae60f50-d6cc-4131-9072-c9543f0decfa/c1
 - (30/11/2026) NITRO SNOWBOARDS Tablas Snowboard Mujer Nitro Snowboards Lectra Brush | 462,1 € | vendedor: Sports Lab ES | https://www.decathlon.es/es/p/mp/tablas-snowboard-mujer-nitro-snowboards-lectra-brush/d7cb6877-a23c-4ddb-a842-ecf002511ac4/c255
+- (02/12/2026) ROSSIGNOL Tabla de snowboard Rossignol XV Wide negra para hombre | 765 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-rossignol-xv-wide-negra-para-hombre/91ad3c69-c18d-449f-a15d-17e4d0f868ca/c1
+- (02/12/2026) ROSSIGNOL Tabla de snowboard Rossignol Ampage Vol.1 Wide negra para hombre | 357 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-rossignol-ampage-vol-1-wide-negra-para-hombre/5a6d1bce-3410-4815-9027-e64e9705cc7a/c1
+- (02/12/2026) ROSSIGNOL Tabla de snowboard Rossignol XV negra para hombre | 765 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-rossignol-xv-negra-para-hombre/9d258be2-ebda-4633-8306-fe3475da63c8/c1
+- (02/12/2026) ROSSIGNOL Tabla de snowboard Rossignol XV Slashimi para hombre | 711 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-rossignol-xv-slashimi-para-hombre/e0862e89-3364-456a-8697-3cb0e1105c3a/c1
+- (02/12/2026) ROSSIGNOL Tabla de snowboard Rossignol One Wide negra para hombre | 636 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-rossignol-one-wide-negra-para-hombre/a78974eb-72c1-4a83-96de-5f09f5c28b35/c1
+- (02/12/2026) ROSSIGNOL Tabla de snowboard Rossignol Ampage Vol.1 negra para hombre | 357 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-rossignol-ampage-vol-1-negra-para-hombre/c6589915-bb0a-4c47-9ea9-fb2ceaff739e/c1
+- (02/12/2026) LIB-TECH Tabla de snowboard Lib Tech Dynamiss azul para mujer | 661,75 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-lib-tech-dynamiss-azul-para-mujer/09ed1951-595e-4236-9ae5-a0cdf7ffacd6/c5
+- (02/12/2026) JONES snowboard Jones Frontier 2.0 | 549 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/snowboard-jones-frontier-2-0/227ca544-a85f-4a77-8521-d88086867a99/c4
+- (02/12/2026) JONES snowboard Flagship | 719 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/snowboard-flagship/5bd56c58-4e53-4c01-90ae-d4b915e2da3b/c27
+- (02/12/2026) JONES Snowboard Jones Freecarver 9000S | 689 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/snowboard-jones-freecarver-9000s/bd2321e8-aac1-4a05-8170-d423b6940ce1/c1
+- (02/12/2026) JONES Snowboard Jones Rally Cat 2027 | 499 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/snowboard-jones-rally-cat-2027/f8c2ce20-7ba5-4f30-9636-6d40b965744c/c4
