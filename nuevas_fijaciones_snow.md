@@ -1,5 +1,5 @@
-# Novedades fijaciones snow — 30/11/2026
-26 fichas del listado de decathlon.es/es/deportes/snowboard/fijaciones que no están en Fijaciones_Snow.json (7 nuevas el 30/11/2026). Pendiente que Javier valide flex, talla y anclaje. Varias son el mismo modelo en distintos colores.
+# Novedades fijaciones snow — 02/12/2026
+29 fichas del listado de decathlon.es/es/deportes/snowboard/fijaciones que no están en Fijaciones_Snow.json (3 nuevas el 02/12/2026). Pendiente que Javier valide flex, talla y anclaje. Varias son el mismo modelo en distintos colores.
 
 - SP BINDINGS SP KIDDO BLACK — 139,90 € — https://www.decathlon.es/es/p/mp/sp-kiddo-black/46529507-3546-402b-b232-5b343f0a2965/c1c5
 - K2 Splitboard Bindings K2 Far Out 2023 — 537,45 € — https://www.decathlon.es/es/p/mp/splitboard-bindings-k2-far-out-2023/e3eec7d8-6df4-4859-a960-1a4659999fce/c1
@@ -27,3 +27,6 @@
 - BURTON Fijaciones de snowboard Burton X EST para hombre, negras — 632,35 € — www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-x-est-para-hombre-negras/77793efd-06ec-4a6f-94c0-9a58917a0ba6/c1
 - BURTON Fijaciones de snowboard Burton Genesis EST Negro — 437,25 € — www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-genesis-est-negro/7d3a4102-1c87-4997-931f-3c6cb093d102/c1
 - SP BINDINGS Fijaciones SP Core Multientry NEGRO — 346,50 € — www.decathlon.es/es/p/mp/fijaciones-sp-core-multientry-negro/fdd0b171-2352-407d-8d0f-421465d4a881/c255
+- BURTON Mujer snowboard fijación Step On Re:Flex Floral Blur — 371,90 € — https://www.decathlon.es/es/p/mp/mujer-snowboard-fijacion-step-on-re-flex-floral-blur/3588d27b-4d8f-4f2b-998e-31be186748c3/novar
+- NITRO Fijaciones Snowboard Hombre Nitro Pucks canted — 83,41 € — https://www.decathlon.es/es/p/mp/fijaciones-snowboard-hombre-nitro-pucks-canted/0a7f8b3a-0c39-49b5-a4b4-bc2aa5f5739e/novar
+- BURTON Fijaciones de snowboard Burton Lexa X Grise/Rosa — 372,10 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-lexa-x-grise-rosa/28cbf50c-ce7e-4005-860f-cf64bf61227e/c24
