@@ -1,6 +1,6 @@
 # Novedades detectadas (esquís con fijaciones no incluidos en esquis.json)
 
-## Pendientes (revisado el 02/12/2026)
+## Pendientes (revisado el 03/12/2026)
 
 - DYNASTAR Pack de esquí Dynastar Elite 5 + fijaciones Xpress W 11 GW verde para mujer | 482 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/pack-de-esqui-dynastar-elite-5-fijaciones-xpress-w-11-gw-verde-para-mujer/44c67cea-599e-4e1d-ac37-b60044908f61/c9
 - DYNASTAR Pack de esquí Vertical Pro W + Fijaciones Look St 10 Mujer | 585,75 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/pack-de-esqui-vertical-pro-w-fijaciones-look-st-10-mujer/5c1556dc-707c-498f-9839-085e2c258462/c14
@@ -66,3 +66,4 @@
 - ROSSIGNOL Esquís Experience W 80 Carbon Xpress + Fijaciones Xpress W 11 Gw Mujer | 622,1 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/esquis-experience-w-80-carbon-xpress-fijaciones-xpress-w-11-gw-mujer/bcfd8760-7457-4599-b89c-f63f46e263bb/c5
 - DYNAFIT Esquís Dynafit Seven Summits+ Femme | 1456,44 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/esquis-dynafit-seven-summits-femme/d13b5c1f-95c9-436e-959b-9ce53c5b80c8/c5
 - VÖLKL Pack de esquís Peregrine 72 + fijaciones Rmotion-t 12 hombre | 1112 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/pack-de-esquis-peregrine-72-fijaciones-rmotion-t-12-hombre/e1df8b23-028a-4596-9bbd-096b3f0f291a/c1
+- Dynastar m free 94 con fijaciones xpress w 11 | 628 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/dynastar-m-free-94-con-fijaciones-xpress-w-11/8be3fdb7-7a66-47ff-b7a0-b5fda0ec0176/c9

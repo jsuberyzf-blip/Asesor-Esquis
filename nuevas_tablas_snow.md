@@ -1,4 +1,4 @@
-# Novedades de snow (revisado el 02/12/2026)
+# Novedades de snow (revisado el 03/12/2026)
 
 ## Pendientes de datos (tablas de adulto)
 - Ninguna. Burton Family Tree High Fidelity, Roxy Xoxo, Nidecker Megalight y Rossignol Ultraviolet ya están en Tablas_Snow.json.
@@ -233,3 +233,22 @@
 - (02/12/2026) JONES snowboard Flagship | 719 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/snowboard-flagship/5bd56c58-4e53-4c01-90ae-d4b915e2da3b/c27
 - (02/12/2026) JONES Snowboard Jones Freecarver 9000S | 689 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/snowboard-jones-freecarver-9000s/bd2321e8-aac1-4a05-8170-d423b6940ce1/c1
 - (02/12/2026) JONES Snowboard Jones Rally Cat 2027 | 499 € | vendedor: marketplace Decathlon (no leído) | https://www.decathlon.es/es/p/mp/snowboard-jones-rally-cat-2027/f8c2ce20-7ba5-4f30-9636-6d40b965744c/c4
+- (03/12/2026) Snowboard jones stratos hombre negro | 690 € | https://www.decathlon.es/es/p/mp/snowboard-jones-stratos-hombre-negro/61774648-06f2-45a1-a8cd-085c82c76b1c/c1
+- (03/12/2026) Snowboard head pride 2 0 ice white para mujer | 328 € | https://www.decathlon.es/es/p/mp/snowboard-head-pride-2-0-ice-white-para-mujer/5a0b51b4-c09d-44ee-981c-12bc62bb13a7/c4
+- (03/12/2026) Head true 2 0 gris snowboard hombre blanco | 358 € | https://www.decathlon.es/es/p/mp/head-true-2-0-gris-snowboard-hombre-blanco/5296561e-53a8-4aa2-a9a4-83ce883eced8/c4
+- (03/12/2026) Tabla de snowboard rossignol evader negra para hombre | 357 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-rossignol-evader-negra-para-hombre/3fa68afc-1a13-4561-804e-cf60eb6f2238/c1
+- (03/12/2026) Tabla de snowboard para hombre ride shadowban | 511,99 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-para-hombre-ride-shadowban/d524f10c-0503-4b8a-a673-ffecc69fced2/c1
+- (03/12/2026) Snowboard twin direccional bataleon fun kink de flex suave | 608,99 € | https://www.decathlon.es/es/p/mp/snowboard-twin-direccional-bataleon-fun-kink-de-flex-suave/ae30cd25-cd8b-4fb0-af07-62dfd30bf545/c255
+- (03/12/2026) Snowboard all mountain direccional rome ravine | 730,99 € | https://www.decathlon.es/es/p/mp/snowboard-all-mountain-direccional-rome-ravine/885697b3-271b-44b5-8241-15a8ff5373c5/novar
+- (03/12/2026) Tabla de snowboard bataleon whatever multicolor | 697,99 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-bataleon-whatever-multicolor/69a06efe-0c34-42ed-83d8-b4348bd4e260/c255
+- (03/12/2026) Tabla de snowboard rossignol xv slashimi para hombre | 711 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-rossignol-xv-slashimi-para-hombre/c59432ca-6aef-40ea-92ec-59b5c5aaba9f/c1
+- (03/12/2026) Tabla de snowboard para mujer ride saturday w | 496,99 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-para-mujer-ride-saturday-w/85468bb0-b308-4f2b-9ddb-f00a2584e992/c4
+- (03/12/2026) Snowboard jones hovercraft 2 0 2027 | 669 € | https://www.decathlon.es/es/p/mp/snowboard-jones-hovercraft-2-0-2027/a12a3eec-19f1-4b4d-a8df-ac55c03b69f8/c30
+- (03/12/2026) Tabla de snowboard para mujer ride saturday w 2024 | 511,99 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-para-mujer-ride-saturday-w-2024/464bcd57-6f36-42b7-80d7-281f929ba19c/c4
+- (03/12/2026) Tabla de snowboard para mujer ride heartbreaker w | 444,99 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-para-mujer-ride-heartbreaker-w/1a6eac00-9077-4daa-a76d-cb434320a1a0/c255
+- (03/12/2026) Tabla de snowboard rossignol evader wide negra para hombre | 357 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-rossignol-evader-wide-negra-para-hombre/63a03790-95c9-4e4a-9fe2-ab2bac892ce6/c1
+- (03/12/2026) Snowboard rossignol sawblade freestyle | 477 € | https://www.decathlon.es/es/p/mp/snowboard-rossignol-sawblade-freestyle/bb8b7306-9c2a-4953-8b3b-5ec8e9ab8fa2/c251
+- (03/12/2026) Hombre snowboard tabla polivalente alternator | 741,99 € | https://www.decathlon.es/es/p/mp/hombre-snowboard-tabla-polivalente-alternator/86bc92f3-a905-4857-bd94-29515f7faee4/novar
+- (03/12/2026) Tabla de snowboard para hombre ride agenda | 445,99 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-para-hombre-ride-agenda/d8e516fa-c9d0-49f0-9b51-b789bd86b9fd/c8
+- (03/12/2026) Tabla de snowboard para mujer ride magic stick w | 415,99 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-para-mujer-ride-magic-stick-w/b7d087ce-8d0d-4006-8d1f-db542ca50d9b/c1
+- (03/12/2026) Tabla de snowboard jones mountain twin negro para hombre | 588,99 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-jones-mountain-twin-negro-para-hombre/5bc2b2a0-573b-41fb-ba20-42eb7d62941a/c255
