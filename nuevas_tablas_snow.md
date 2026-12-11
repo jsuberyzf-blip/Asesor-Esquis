@@ -1,4 +1,4 @@
-# Novedades de snow (revisado el 03/12/2026)
+# Novedades de snow (revisado el 11/12/2026)
 
 ## Pendientes de datos (tablas de adulto)
 - Ninguna. Burton Family Tree High Fidelity, Roxy Xoxo, Nidecker Megalight y Rossignol Ultraviolet ya están en Tablas_Snow.json.
@@ -252,3 +252,19 @@
 - (03/12/2026) Tabla de snowboard para hombre ride agenda | 445,99 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-para-hombre-ride-agenda/d8e516fa-c9d0-49f0-9b51-b789bd86b9fd/c8
 - (03/12/2026) Tabla de snowboard para mujer ride magic stick w | 415,99 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-para-mujer-ride-magic-stick-w/b7d087ce-8d0d-4006-8d1f-db542ca50d9b/c1
 - (03/12/2026) Tabla de snowboard jones mountain twin negro para hombre | 588,99 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-jones-mountain-twin-negro-para-hombre/5bc2b2a0-573b-41fb-ba20-42eb7d62941a/c255
+
+## 11/12/2026
+- (11/12/2026) RAVEN Tabla de snowboard PRO Sensei Limited | 279,9 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-pro-sensei-limited/e06c8376-751e-4723-bcd2-db1193cfdd5e/c1c20
+- (11/12/2026) K2 Tabla de snowboard para mujer K2 Metropolitan | 543,3 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-para-mujer-k2-metropolitan/5b6c7838-3391-429c-8fc5-b6a22d2f5774/c5
+- (11/12/2026) ROSSIGNOL Tabla de snowboard Rossignol XV Slashimi para hombre | 711 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-rossignol-xv-slashimi-para-hombre/833dff7a-c196-49de-b004-e31da977b40d/c1
+- (11/12/2026) NITRO Tabla de snowboard direccional Nitro Prime Raw | 461,75 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-direccional-nitro-prime-raw/25856477-78bb-440c-b4e4-722b7eb49106/c255
+- (11/12/2026) BURTON Hombre Snowboard Todo Terreno Camber Alekesam Family Tree | 619,99 € | https://www.decathlon.es/es/p/mp/hombre-snowboard-todo-terreno-camber-alekesam-family-tree/2fec4719-7a33-4f04-b948-c81967eab322/novar
+- (11/12/2026) JONES Snowboard Jones Flagship 2027 | 769 € | https://www.decathlon.es/es/p/mp/snowboard-jones-flagship-2027/557009d3-1a1b-43d8-96d8-ab5e8a012ff3/c27
+- (11/12/2026) JONES Tabla de snowboard Jones Twin Sister Rojo para mujer | 583 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-jones-twin-sister-rojo-para-mujer/829dad30-1625-42d1-9c13-b4e3ff628488/c255
+- (11/12/2026) BATALEON Tabla de snowboard Bataleon Cruiser Violet | 533,8 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-bataleon-cruiser-violet/86d114ce-186f-4f5e-b226-a2594d278c3d/c16
+- (11/12/2026) JONES Adulto Snowboard polivalente twin direccional Rally Cat JONES | 549,99 € | https://www.decathlon.es/es/p/mp/adulto-snowboard-polivalente-twin-direccional-rally-cat-jones/b5fd9170-0c12-4396-922e-04e4489165df/novar
+- (11/12/2026) JONES Tabla De Snowboard Frontier Hombre | 564,99 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-frontier-hombre/ced5ecb6-a601-4acc-a195-b13a81cc39d1/c5
+- (11/12/2026) JONES Tabla de snowboard Jones Howler Multicolor para hombre | 700 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-jones-howler-multicolor-para-hombre/d103729b-4577-4ae7-9796-5a548b164a40/c1
+- (11/12/2026) NIDECKER Snowboard para mujer Nidecker Sensor Pro, rosa | 515,5 € | https://www.decathlon.es/es/p/mp/snowboard-para-mujer-nidecker-sensor-pro-rosa/db3cfd23-b6c6-4aec-a98c-aa35062a61f7/novar
+- (11/12/2026) JONES Tabla de snowboard Mountain Twin para hombre | 678,99 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-mountain-twin-para-hombre/f90faf9b-d674-43e9-a11d-f08cbd15f213/c5
+- (11/12/2026) BURTON Tabla de snowboard Burton Stylus para mujer | 405,7 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-burton-stylus-para-mujer/fae0d434-495b-40c3-aa2b-bbbd522bf557/c255
