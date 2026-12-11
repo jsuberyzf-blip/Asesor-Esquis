@@ -1,37 +1,58 @@
-# Novedades fijaciones snow — 03/12/2026
-34 fichas del listado de decathlon.es/es/deportes/snowboard/fijaciones que no están en Fijaciones_Snow.json (5 nuevas el 03/12/2026). Pendiente que Javier valide flex, talla y anclaje. Varias son el mismo modelo en distintos colores.
+# Novedades fijaciones snow — 11/12/2026
+55 fichas del listado de decathlon.es/es/deportes/snowboard/fijaciones que no están en Fijaciones_Snow.json (28 nuevas el 11/12/2026). Pendiente que Javier valide flex, talla y anclaje. Varias son el mismo modelo en distintos colores.
 
 - SP BINDINGS SP KIDDO BLACK — 139,90 € — https://www.decathlon.es/es/p/mp/sp-kiddo-black/46529507-3546-402b-b232-5b343f0a2965/c1c5
-- K2 Splitboard Bindings K2 Far Out 2023 — 537,45 € — https://www.decathlon.es/es/p/mp/splitboard-bindings-k2-far-out-2023/e3eec7d8-6df4-4859-a960-1a4659999fce/c1
+- K2 Splitboard Bindings K2 Far Out 2023 — 648,00 € — https://www.decathlon.es/es/p/mp/splitboard-bindings-k2-far-out-2023/e3eec7d8-6df4-4859-a960-1a4659999fce/c1
 - BURTON Fijaciones de snowboard Burton Mission Smalls Plata — 213,60 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-mission-smalls-plata/a4205e4f-7b44-40ae-b04f-b0cf8b29a493/c249
 - ROSSIGNOL Fijación De Snowboard Rookie Xs Niño — 143 € — https://www.decathlon.es/es/p/mp/fijacion-de-snowboard-rookie-xs-nino/7c75547c-eec3-497b-8d41-081a29dc6a07/c1
-- JONES Snowboard Bindings Jones Youth Asteroid 2027 — 229,45 € — https://www.decathlon.es/es/p/mp/snowboard-bindings-jones-youth-asteroid-2027/fe1749ae-e14a-495a-98b6-22ae23707c3a/c1
-- UNION Fijaciones de splitboard Union Charger Blancas — 501,95 € — https://www.decathlon.es/es/p/mp/fijaciones-de-splitboard-union-charger-blancas/663d5fb0-5711-4406-a389-b2444ac41276/c4
-- FLOW Snowboard Bindings Flow Micron 2025 — 180,40 € — https://www.decathlon.es/es/p/mp/snowboard-bindings-flow-micron-2025/2ce3bac2-2ef0-49d3-a5d7-7954bcef5643/c1
+- JONES Snowboard Bindings Jones Youth Asteroid 2027 — 248,95 € — https://www.decathlon.es/es/p/mp/snowboard-bindings-jones-youth-asteroid-2027/fe1749ae-e14a-495a-98b6-22ae23707c3a/c1
+- UNION Fijaciones de splitboard Union Charger Blancas — 551,85 € — https://www.decathlon.es/es/p/mp/fijaciones-de-splitboard-union-charger-blancas/663d5fb0-5711-4406-a389-b2444ac41276/c4
+- FLOW Snowboard Bindings Flow Micron 2025 — 167,95 € — https://www.decathlon.es/es/p/mp/snowboard-bindings-flow-micron-2025/2ce3bac2-2ef0-49d3-a5d7-7954bcef5643/c1
 - BURTON Fijaciones de snowboard Burton Smalls Azul — 214,90 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-smalls-azul/4f2b5167-2e1c-4eaa-a273-91a78fb01794/c5
-- JONES Snowboard Bindings Jones Eclipse 2027 — 160,40 € — https://www.decathlon.es/es/p/mp/snowboard-bindings-jones-eclipse-2027/83b036f5-8550-43a2-b6d0-34fbb5944e28/c1
-- BURTON Fijaciones de snowboard Burton Smalls Neo Mint/White — 191,55 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-smalls-neo-mint-white/b293c6d1-872d-4dd1-9834-0cda71e3effb/c4
-- JONES Snowboard Bindings Jones Apollo Pro 2027 — 727,85 € — https://www.decathlon.es/es/p/mp/snowboard-bindings-jones-apollo-pro-2027/b6aab334-7a5f-452e-80a4-a9b17072f28c/c1
-- fijaciones de snowboard nitro team pro negras y rojas para mujer — 359,90 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-nitro-team-pro-negras-y-rojas-para-mujer/0f910b7b-5687-4ec1-8c48-f4c8a2183b8b/c1c14
+- JONES Snowboard Bindings Jones Eclipse 2027 — 167,25 € — https://www.decathlon.es/es/p/mp/snowboard-bindings-jones-eclipse-2027/83b036f5-8550-43a2-b6d0-34fbb5944e28/c1
+- BURTON Fijaciones de snowboard Burton Smalls Neo Mint/White — 190,55 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-smalls-neo-mint-white/b293c6d1-872d-4dd1-9834-0cda71e3effb/c4
+- JONES Snowboard Bindings Jones Apollo Pro 2027 — 668,00 € — https://www.decathlon.es/es/p/mp/snowboard-bindings-jones-apollo-pro-2027/b6aab334-7a5f-452e-80a4-a9b17072f28c/c1
+- fijaciones de snowboard nitro team pro negras y rojas para mujer — 406,35 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-nitro-team-pro-negras-y-rojas-para-mujer/0f910b7b-5687-4ec1-8c48-f4c8a2183b8b/c1c14
 - talent fijaciones de snowboard — 179,90 € — https://www.decathlon.es/es/p/mp/talent-fijaciones-de-snowboard/28820ab6-3e77-42ac-aa50-8193dc4d90db/c1
 - one fijaciones de snowboard — 299,90 € — https://www.decathlon.es/es/p/mp/one-fijaciones-de-snowboard/5ce066d6-458c-436a-a5dd-bf1b566f44fb/c255
-- fijaciones de snowboard negras nitro team pro — 386,20 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-negras-nitro-team-pro/7939f3b7-ea40-4f5d-8fc1-96ebfacd90fa/c1
-- snowboard bindings jones nebula fase 2027 — 278,00 € — https://www.decathlon.es/es/p/mp/snowboard-bindings-jones-nebula-fase-2027/bbe5b6ca-8dff-43da-859a-95456ae242a4/c5
-- fijaciones de snowboard nitro team pro negras y rojas — 391,55 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-nitro-team-pro-negras-y-rojas/c4aa68b5-4ad6-4ad5-9b72-fe7f08762dd5/c1c14
-- snowboard bindings rome trace hw 2026 — 249,95 € — https://www.decathlon.es/es/p/mp/snowboard-bindings-rome-trace-hw-2026/dcb64a0f-e364-462f-9722-daf269d7e5e8/novar
+- fijaciones de snowboard negras nitro team pro — 406,35 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-negras-nitro-team-pro/7939f3b7-ea40-4f5d-8fc1-96ebfacd90fa/c1
+- snowboard bindings jones nebula fase 2027 — 299,95 € — https://www.decathlon.es/es/p/mp/snowboard-bindings-jones-nebula-fase-2027/bbe5b6ca-8dff-43da-859a-95456ae242a4/c5
+- fijaciones de snowboard nitro team pro negras y rojas — 406,35 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-nitro-team-pro-negras-y-rojas/c4aa68b5-4ad6-4ad5-9b72-fe7f08762dd5/c1c14
+- snowboard bindings rome trace hw 2026 — 263,90 € — https://www.decathlon.es/es/p/mp/snowboard-bindings-rome-trace-hw-2026/dcb64a0f-e364-462f-9722-daf269d7e5e8/novar
 - talent fijaciones de snowboard — 179,90 € — https://www.decathlon.es/es/p/mp/talent-fijaciones-de-snowboard/e78a88fd-e797-4bbc-bb89-d48c0df74c13/c255
-- BURTON Fijaciones de snowboard Burton Lexa X Grise/Rosa — 372,10 € — www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-lexa-x-grise-rosa/28cbf50c-ce7e-4005-860f-cf64bf61227e/c24
-- BURTON Fijaciones de snowboard Burton Escapade EST Negras — 437,55 € — www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-escapade-est-negras/2eaa59a2-7313-4989-855a-25f1bc88363a/c1
-- BURTON Mujer snowboard fijación Step On Re:Flex Floral Blur — 369,40 € — www.decathlon.es/es/p/mp/mujer-snowboard-fijacion-step-on-re-flex-floral-blur/3588d27b-4d8f-4f2b-998e-31be186748c3/novar
-- BURTON Fijaciones de snowboard Burton Genesis EST Negras — 445,35 € — www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-genesis-est-negras/3fe4f7e6-d82a-4423-809e-45bab10901dd/c1
-- BURTON Fijaciones de snowboard Burton X EST para hombre, negras — 632,35 € — www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-x-est-para-hombre-negras/77793efd-06ec-4a6f-94c0-9a58917a0ba6/c1
-- BURTON Fijaciones de snowboard Burton Genesis EST Negro — 437,25 € — www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-genesis-est-negro/7d3a4102-1c87-4997-931f-3c6cb093d102/c1
-- SP BINDINGS Fijaciones SP Core Multientry NEGRO — 346,50 € — www.decathlon.es/es/p/mp/fijaciones-sp-core-multientry-negro/fdd0b171-2352-407d-8d0f-421465d4a881/c255
-- BURTON Mujer snowboard fijación Step On Re:Flex Floral Blur — 371,90 € — https://www.decathlon.es/es/p/mp/mujer-snowboard-fijacion-step-on-re-flex-floral-blur/3588d27b-4d8f-4f2b-998e-31be186748c3/novar
-- NITRO Fijaciones Snowboard Hombre Nitro Pucks canted — 83,41 € — https://www.decathlon.es/es/p/mp/fijaciones-snowboard-hombre-nitro-pucks-canted/0a7f8b3a-0c39-49b5-a4b4-bc2aa5f5739e/novar
-- BURTON Fijaciones de snowboard Burton Lexa X Grise/Rosa — 372,10 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-lexa-x-grise-rosa/28cbf50c-ce7e-4005-860f-cf64bf61227e/c24
+- BURTON Mujer snowboard fijación Step On Re:Flex Floral Blur — 359,35 € — https://www.decathlon.es/es/p/mp/mujer-snowboard-fijacion-step-on-re-flex-floral-blur/3588d27b-4d8f-4f2b-998e-31be186748c3/novar
+- NITRO Fijaciones Snowboard Hombre Nitro Pucks canted — 85,91 € — https://www.decathlon.es/es/p/mp/fijaciones-snowboard-hombre-nitro-pucks-canted/0a7f8b3a-0c39-49b5-a4b4-bc2aa5f5739e/novar
+- BURTON Fijaciones de snowboard Burton Lexa X Grise/Rosa — 396,95 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-lexa-x-grise-rosa/28cbf50c-ce7e-4005-860f-cf64bf61227e/c24
 - THIRTYTWO Fijaciones de snowboard ThirtyTwo T32M Fase Blanco para hombre — 346,99 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-thirtytwo-t32m-fase-blanco-para-hombre/27e41c5f-bbe7-41dc-b380-e163fd1b97e6/c4
-- THIRTYTWO Fijaciones de snowboard ThirtyTwo T32M Stevens Fase Marrón para hombre — 348,00 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-thirtytwo-t32m-stevens-fase-marron-para-hombre/390c469a-5f0a-40d8-b945-5b0e84c33b87/c27
+- THIRTYTWO Fijaciones de snowboard ThirtyTwo T32M Stevens Fase Marrón para hombre — 366,99 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-thirtytwo-t32m-stevens-fase-marron-para-hombre/390c469a-5f0a-40d8-b945-5b0e84c33b87/c27
 - THIRTYTWO Fijaciones de snowboard ThirtyTwo T32M Fava Fase Blanco para hombre — 346,99 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-thirtytwo-t32m-fava-fase-blanco-para-hombre/44e8f841-b445-4dfb-93d6-a1949edf8cf8/c4
-- NIDECKER Snowboard Bindings Nidecker Flow Nexus 2027 — 226,99 € — https://www.decathlon.es/es/p/mp/snowboard-bindings-nidecker-flow-nexus-2027/5de98754-63b3-4969-a5d7-c501ffe75a6b/c4
-- SP BINDINGS Fijaciones SP Core Multientry NEGRO — 345,40 € — https://www.decathlon.es/es/p/mp/fijaciones-sp-core-multientry-negro/fdd0b171-2352-407d-8d0f-421465d4a881/c255
+- NIDECKER Snowboard Bindings Nidecker Flow Nexus 2027 — 224,99 € — https://www.decathlon.es/es/p/mp/snowboard-bindings-nidecker-flow-nexus-2027/5de98754-63b3-4969-a5d7-c501ffe75a6b/c4
+- SP BINDINGS Fijaciones SP Core Multientry NEGRO — 346,60 € — https://www.decathlon.es/es/p/mp/fijaciones-sp-core-multientry-negro/fdd0b171-2352-407d-8d0f-421465d4a881/c255
+- SP BINDINGS sp bindings fijaciones de snowboard core 2027 multi entry silver — 289,90 € — https://www.decathlon.es/es/p/mp/sp-bindings-fijaciones-de-snowboard-core-2027-multi-entry-silver/53b777c3-348c-4718-a4fe-0d31c250bcb8/c169
+- DRAKE fijaciones de snowboard drake king — 182,99 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-drake-king/d903d583-9164-43a0-8b39-d9ac20dbc42d/c1
+- BURTON fijaciones de snowboard burton cartel x est blancas — 402,99 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-cartel-x-est-blancas/ac668e96-6761-46b0-a5c5-615dc39e443e/c4
+- BURTON fijacion de snowboard burton cartel x blanca — 402,99 € — https://www.decathlon.es/es/p/mp/fijacion-de-snowboard-burton-cartel-x-blanca/956ef1eb-c8af-4eb0-a473-5b244203863a/c4
+- BURTON fijaciones de snowboard burton step on genesis negra — 454,99 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-step-on-genesis-negra/ef68c853-22a0-45f5-88db-ca1ebe6bb012/c1
+- BURTON fijaciones de snowboard burton step on genesis violeta — 454,99 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-step-on-genesis-violeta/bf158c8b-dba8-41d2-b34d-2c3c8f7fbab0/c16
+- DRAKE fijaciones de snowboard drake king para hombre — 183,99 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-drake-king-para-hombre/9460b74e-a940-47ff-8798-6d9d766723f5/c251
+- NORTHWAVE fijaciones de snowboard northwave drake reload plata — 224,99 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-northwave-drake-reload-plata/e467c0e4-e855-405a-99c0-cfd72986a114/c249
+- RIDE fijaciones de esqui snow specter jr black all mountain nino — 207,00 € — https://www.decathlon.es/es/p/mp/fijaciones-de-esqui-snow-specter-jr-black-all-mountain-nino/da684600-dfd7-436f-9edb-065c4adc344e/c1
+- BURTON fijaciones de snowboard burton cartel x est naranja — 402,99 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-cartel-x-est-naranja/fd6c2250-ea48-4916-be96-2e1e35c7031b/c20
+- BURTON fijaciones de snowboard burton genesis est negro — 454,99 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-genesis-est-negro/7d3a4102-1c87-4997-931f-3c6cb093d102/c1
+- JONES snowboard bindings jones mercury fase 2026 — 368,00 € — https://www.decathlon.es/es/p/mp/snowboard-bindings-jones-mercury-fase-2026/846a185e-6e3e-4282-a389-331e3153b23b/c4
+- DRAKE fijaciones de snowboard drake fifty para hombre — 196,99 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-drake-fifty-para-hombre/0f25c5a0-4f7f-4f52-bdc8-55e025473ab9/c1
+- BURTON fijaciones de snowboard burton cartel x est blancas — 402,99 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-cartel-x-est-blancas/23efca19-bd2d-4b19-8761-be714afe10ac/c4
+- BURTON fijaciones de snowboard burton step on genesis re flex violet — 454,99 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-step-on-genesis-re-flex-violet/130e1a08-d0c3-4afe-b7b5-1b3d659655fe/c16
+- BURTON fijacion de snowboard burton cartel x blanca — 402,99 € — https://www.decathlon.es/es/p/mp/fijacion-de-snowboard-burton-cartel-x-blanca/53baf725-e194-459f-b39d-3bc5c38efa0e/c4
+- BURTON fijaciones de snowboard burton step on genesis est negro — 454,99 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-step-on-genesis-est-negro/9d087e59-acdd-47b7-92a2-4a53c3c19a33/c1
+- BURTON fijaciones de snowboard burton step on reflex multicolor — 354,30 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-step-on-reflex-multicolor/a9c0d162-0b2d-43cc-b3aa-d10f0f15a108/c255
+- NITRO SNOWBOARDS fijaciones de snowboard negras nitro team pro — 406,35 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-negras-nitro-team-pro/113f55a0-5f51-4f15-b8ea-33f231698bda/c1
+- HEAD snowboard bindings head fx one lyt 2024 — 216,00 € — https://www.decathlon.es/es/p/mp/snowboard-bindings-head-fx-one-lyt-2024/3252ce17-0f49-4d1e-bbf2-1abee834f9ae/c1
+- RIDE fijaciones de snowboard para ninos ride k 1 jr — 264,99 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-para-ninos-ride-k-1-jr/53de9661-3b44-475b-9797-f050e9106ae9/c1
+- SP BINDINGS sp bindings fijaciones de snowboard core 2027 multi entry silver — 289,90 € — https://www.decathlon.es/es/p/mp/sp-bindings-fijaciones-de-snowboard-core-2027-multi-entry-silver/5c090737-b326-4fad-b8ba-027711849b5f/c169
+- BURTON fijaciones de snowboard burton cartel x est amarillas — 375,40 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-cartel-x-est-amarillas/7e1b4248-efa4-4161-97f9-a652528d680d/c22c1
+- HEAD pack snowboard head true 2 0 con fijaciones fx one — 546,45 € — https://www.decathlon.es/es/p/mp/pack-snowboard-head-true-2-0-con-fijaciones-fx-one/9f4b2312-13d1-4e3c-bdfe-b314ea322fe8/c251
+- NITRO SNOWBOARDS fijacion de snowboard negra nitro rambler — 274,40 € — https://www.decathlon.es/es/p/mp/fijacion-de-snowboard-negra-nitro-rambler/a6e14582-9668-4cc2-9264-0f2957a0876a/c1
+- BURTON fijacion de snowboard burton step on reflex rose para mujer — 363,10 € — https://www.decathlon.es/es/p/mp/fijacion-de-snowboard-burton-step-on-reflex-rose-para-mujer/b4909200-89be-4b83-84bc-a85b3d4d4bde/novar
+- BURTON fijaciones de snowboard burton step on genesis est negras — 474,25 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-step-on-genesis-est-negras/d016a379-030a-4dc4-9aa7-24f6ea95eb7d/c1
+- SALOMON fijaciones de snowboard salomon rhythm blancas — 197,40 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-salomon-rhythm-blancas/ef92e08d-8fd5-4296-98c5-9c5ba52f4358/c255
