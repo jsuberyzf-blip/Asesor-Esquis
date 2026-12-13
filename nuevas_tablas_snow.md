@@ -1,4 +1,4 @@
-# Novedades de snow (revisado el 11/12/2026)
+# Novedades de snow (revisado el 13/12/2026)
 
 ## Pendientes de datos (tablas de adulto)
 - Ninguna. Burton Family Tree High Fidelity, Roxy Xoxo, Nidecker Megalight y Rossignol Ultraviolet ya están en Tablas_Snow.json.
@@ -268,3 +268,6 @@
 - (11/12/2026) NIDECKER Snowboard para mujer Nidecker Sensor Pro, rosa | 515,5 € | https://www.decathlon.es/es/p/mp/snowboard-para-mujer-nidecker-sensor-pro-rosa/db3cfd23-b6c6-4aec-a98c-aa35062a61f7/novar
 - (11/12/2026) JONES Tabla de snowboard Mountain Twin para hombre | 678,99 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-mountain-twin-para-hombre/f90faf9b-d674-43e9-a11d-f08cbd15f213/c5
 - (11/12/2026) BURTON Tabla de snowboard Burton Stylus para mujer | 405,7 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-burton-stylus-para-mujer/fae0d434-495b-40c3-aa2b-bbbd522bf557/c255
+- ROSSIGNOL Tabla de snowboard Rossignol Ampage Vol.1 negra para hombre | 357 € | vendedor: Snow Concept | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-rossignol-ampage-vol-1-negra-para-hombre/ea2d30b9-20e3-48a0-9a85-6ad2def5e336/c1
+- JONES Tabla de snowboard Jones Rally Cat Rosa para mujer | 499 € | vendedor: Snow Concept | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-jones-rally-cat-rosa-para-mujer/7d0f585f-d35d-4833-b332-f5f8c2d626bb/c14
+- JONES Tabla de snowboard Jones Mountain Twin Pro Negro para hombre | 719 € | vendedor: Snow Concept | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-jones-mountain-twin-pro-negro-para-hombre/c9d5aaa2-f7d5-4795-ac3b-f4b60e793693/c1
