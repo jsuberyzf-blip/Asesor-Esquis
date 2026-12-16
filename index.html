@@ -372,12 +372,14 @@ const miss=[];if(!q.g)miss.push("para quién es");if(!(q.h>=130&&q.h<=215))miss.
 if(miss.length){err.textContent="Falta indicar "+miss.join(", ")+".";return}
 err.textContent="";
 logBusq("Esquí",q);
-const mkPool=q=>SKIS.filter(s=>(s.c===q.c||(q.c==="Pista"&&wideShort(s)&&s.s!=="Surf / flotación"))&&(s.p===q.g||s.p==="Unisex")&&!(s.r>=30)&&!(q.s==="surf"&&q.c==="Pista"&&!(s.r>15))).map(s=>{const t=fitSize(s,q);return {...s,t,sc:score(s,q,t)-(t===null?1:0)}}).filter(s=>s.sc>=0&&s.t!==-1).sort((a,b)=>b.sc-a.sc||a.pr-b.pr);
+const mkPool=q=>SKIS.filter(s=>(s.c===q.c||(q.c==="Pista"&&wideShort(s)&&s.s!=="Surf / flotación"))&&(s.p===q.g||s.p==="Unisex")&&!(s.r>=30)&&!(q.s==="surf"&&q.c==="Pista"&&!(s.r>15))).map(s=>{const t=fitSize(s,q);return {...s,t,sc:score(s,q,t)-(t===null?1:0)}}).filter(s=>s.sc>=0&&(q._all||s.t!==-1)).sort((a,b)=>b.sc-a.sc||a.pr-b.pr);
 const pool=mkPool(q);
 let o=pick(pool.filter(s=>own(s.m)),3), x=pick(pool.filter(s=>!own(s.m)),5);
 // Intermedio: si faltan esquis de su nivel (p. ej. All mountain o Freeride), se completa con Intermedio-Avanzado
 if(q.l===1&&(o.length<3||x.length<5)){const pool2=mkPool({...q,_fb:true}).filter(s=>s.lv==="Intermedio-Avanzado");const fill=(cur,isOwn,n)=>{const seen=new Set(cur.map(key));const r=[...cur];for(const s of pool2.filter(s=>own(s.m)===isOwn)){const k=key(s);if(seen.has(k))continue;seen.add(k);r.push(s);if(r.length===n)break}return r};o=fill(o,true,3);x=fill(x,false,5)}
 const pool2=q.l===1?mkPool({...q,_fb:true}).filter(s=>s.lv==="Intermedio-Avanzado"):[];
+let fullAll=null;
+function getAll(){if(!fullAll){const p1=mkPool({...q,_all:true});const p2=q.l===1?mkPool({...q,_fb:true,_all:true}).filter(s=>s.lv==="Intermedio-Avanzado"):[];fullAll=[...p1,...p2]}return fullAll}
 const [lmin,lmax]=length(q);
 const all=[...o,...x].sort((a,b)=>b.sc-a.sc);const best=all[0];
 const seenF=new Set(),full=[];
@@ -393,26 +395,29 @@ function fltWire(p,redraw,rngs){const st={open:false};
  return st}
 const out=document.getElementById("sk-out");
 const shell=`<div class="size"><div class="big">${lmin}–${lmax} cm</div><p>Longitud orientativa para ${q.h} cm de altura, nivel ${LV[q.l].toLowerCase()} y ${SENS_TXT[q.s]}. Ajusta unos centímetros según peso y forma física.</p></div>
-${fltHtml("sk","Precio y ancho de patín",`<p class="note" style="margin:0 0 6px">Los filtros se aplican a Marca Decathlon y a Otras marcas. Si no marcas nada, salen todos los esquís recomendados. El ancho de patín va de 65 a 130 mm.</p>${rngHtml("sk-p","Rango de precio","€",pMin,pMax)}${rngHtml("sk-w","Rango de ancho de patín","mm",65,130,[65,130])}`)}
+${fltHtml("sk","Precio, ancho de patín y largo de esquí",`<p class="note" style="margin:0 0 6px">Los filtros se aplican a Marca Decathlon y a Otras marcas. Si no marcas nada, salen todos los esquís recomendados. El ancho de patín va de 65 a 130 mm y el largo de esquí de 100 a 220 cm. Con el filtro de largo se buscan esquís con esa talla aunque no sea la orientativa.</p>${rngHtml("sk-p","Rango de precio","€",pMin,pMax)}${rngHtml("sk-w","Rango de ancho de patín","mm",65,130,[65,130])}${rngHtml("sk-l","Rango de largo de esquí","cm",100,220,[100,220])}`)}
 <div id="sk-list"></div>
 <p class="note">Precios y vendedores según decathlon.es${UPD?" (actualizado "+UPD+")":""}. Comprueba stock y talla disponible antes de cerrar la venta.</p><button class="reset" type="button" id="sk-again">Nuevo cliente</button>`;
 out.innerHTML=shell;
 const $=id=>document.getElementById(id);
 function drawList(){
- const [mn,mx]=rngVal("sk-p"),[wn,wx]=rngVal("sk-w");
- const aP=isFinite(mn)||isFinite(mx),aW=isFinite(wn)||isFinite(wx),act=aP||aW;
- const rango=(aP?` · precio entre ${isFinite(mn)?mn:pMin} y ${isFinite(mx)?mx:pMax} €`:"")+(aW?` · patín entre ${isFinite(wn)?wn:65} y ${isFinite(wx)?wx:130} mm`:"");
- $("sk-fs").textContent=act?"Filtro activo"+rango:(F.open?"Ocultar":"Precio y ancho de patín");
- const L=full.filter(s=>s.pr>=mn&&s.pr<=mx&&(!aW||(s.w&&s.w>=wn&&s.w<=wx)));
+ const [mn,mx]=rngVal("sk-p"),[wn,wx]=rngVal("sk-w"),[ln,lx]=rngVal("sk-l");
+ const aL=isFinite(ln)||isFinite(lx);
+ let base=full;
+ if(aL){const c=(isFinite(ln)&&isFinite(lx))?(ln+lx)/2:(isFinite(ln)?ln:lx);const seen=new Set();base=[];for(const s of getAll()){const z=(s.z||[]).filter(v=>v>=ln&&v<=lx);if(!z.length)continue;const k=key(s);if(seen.has(k))continue;seen.add(k);base.push({...s,t:z.reduce((p,v)=>Math.abs(v-c)<Math.abs(p-c)?v:p)})}}
+ const aP=isFinite(mn)||isFinite(mx),aW=isFinite(wn)||isFinite(wx),act=aP||aW||aL;
+ const rango=(aP?` · precio entre ${isFinite(mn)?mn:pMin} y ${isFinite(mx)?mx:pMax} €`:"")+(aW?` · patín entre ${isFinite(wn)?wn:65} y ${isFinite(wx)?wx:130} mm`:"")+(aL?` · largo entre ${isFinite(ln)?ln:100} y ${isFinite(lx)?lx:220} cm`:"");
+ $("sk-fs").textContent=act?"Filtro activo"+rango:(F.open?"Ocultar":"Precio, ancho de patín y largo de esquí");
+ const L=base.filter(s=>s.pr>=mn&&s.pr<=mx&&(!aW||(s.w&&s.w>=wn&&s.w<=wx)));
  const O=L.filter(s=>own(s.m)).slice(0,3),X=L.filter(s=>!own(s.m));
  let h=`<h2>Marca Decathlon</h2>`;
- h+=O.length?O.map(s=>card(s,s===best)).join(""):`<p class="note">${act?"No hay esquís Wedze o Quechua con ese filtro.":"No hay esquís Wedze o Quechua de "+q.c.toLowerCase()+" para este perfil. Prueba con otra zona de esquí."}</p>`;
+ h+=O.length?O.map(s=>card(s,!!best&&s.id===best.id)).join(""):`<p class="note">${act?"No hay esquís Wedze o Quechua con ese filtro.":"No hay esquís Wedze o Quechua de "+q.c.toLowerCase()+" para este perfil. Prueba con otra zona de esquí."}</p>`;
  if(!act&&O.length&&O.length<3) h+=`<p class="note">Solo hay ${O.length===1?"un modelo":"dos modelos"} de marca Decathlon que encajen con este perfil.</p>`;
  h+=`<h2>Otras marcas</h2><p class="count">${X.length} esquís${rango} · del más recomendado al menos recomendado</p>`;
- h+=X.length?X.map(s=>card(s,s===best)).join(""):`<p class="note">${act?"No hay modelos de otras marcas con ese filtro. Amplía el rango.":"No hay modelos de otras marcas para este perfil."}</p>`;
+ h+=X.length?X.map(s=>card(s,!!best&&s.id===best.id)).join(""):`<p class="note">${act?"No hay modelos de otras marcas con ese filtro. Amplía el rango.":"No hay modelos de otras marcas para este perfil."}</p>`;
  $("sk-list").innerHTML=h;
 }
-const F=fltWire("sk",drawList,["sk-p","sk-w"]);
+const F=fltWire("sk",drawList,["sk-p","sk-w","sk-l"]);
 drawList();
 out.classList.remove("show");void out.offsetWidth;out.classList.add("show");
 out.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
