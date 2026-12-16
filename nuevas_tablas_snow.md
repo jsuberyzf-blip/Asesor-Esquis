@@ -1,4 +1,4 @@
-# Novedades de snow (revisado el 13/12/2026)
+# Novedades de snow (revisado el 16/12/2026)
 
 ## Pendientes de datos (tablas de adulto)
 - Ninguna. Burton Family Tree High Fidelity, Roxy Xoxo, Nidecker Megalight y Rossignol Ultraviolet ya están en Tablas_Snow.json.
@@ -271,3 +271,4 @@
 - ROSSIGNOL Tabla de snowboard Rossignol Ampage Vol.1 negra para hombre | 357 € | vendedor: Snow Concept | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-rossignol-ampage-vol-1-negra-para-hombre/ea2d30b9-20e3-48a0-9a85-6ad2def5e336/c1
 - JONES Tabla de snowboard Jones Rally Cat Rosa para mujer | 499 € | vendedor: Snow Concept | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-jones-rally-cat-rosa-para-mujer/7d0f585f-d35d-4833-b332-f5f8c2d626bb/c14
 - JONES Tabla de snowboard Jones Mountain Twin Pro Negro para hombre | 719 € | vendedor: Snow Concept | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-jones-mountain-twin-pro-negro-para-hombre/c9d5aaa2-f7d5-4795-ac3b-f4b60e793693/c1
+- (16/12/2026) RIDE Tabla De Snowboard Agenda Wide All Mountain Hombre | 447 € | https://www.decathlon.es/es/p/mp/tabla-de-snowboard-agenda-wide-all-mountain-hombre/d43fa28d-e458-4ae5-ba39-dd43569bace6/c255
