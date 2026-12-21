@@ -1,5 +1,5 @@
-# Novedades fijaciones snow — 20/12/2026
-64 fichas del listado de decathlon.es/es/deportes/snowboard/fijaciones que no están en Fijaciones_Snow.json (15 nuevas el 20/12/2026). Pendiente que Javier valide flex, talla y anclaje. Varias son el mismo modelo en distintos colores.
+# Novedades fijaciones snow — 21/12/2026
+65 fichas del listado de decathlon.es/es/deportes/snowboard/fijaciones que no están en Fijaciones_Snow.json (1 nueva el 21/12/2026). Pendiente que Javier valide flex, talla y anclaje. Varias son el mismo modelo en distintos colores.
 
 - 2 coloresDRAKE Fijaciones de snowboard Drake Fifty para hombre2 coloresPrecio actual  196,99 €Vendido y enviado por ekwip — 196,99 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-drake-fifty-para-hombre/0f25c5a0-4f7f-4f52-bdc8-55e025473ab9/c1
 - NITRO Talent - Fijaciones de SnowboardPrecio actual  179,90 €Vendido y enviado por Hawaiisurf — 179,90 € — https://www.decathlon.es/es/p/mp/talent-fijaciones-de-snowboard/e78a88fd-e797-4bbc-bb89-d48c0df74c13/c255
@@ -65,3 +65,4 @@
 - ROSSIGNOL Fijaciones de snowboard Rossignol Soulside PlateadoPrecio actual 95,00 €Vendid — 95 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-rossignol-soulside-plateado/dceb0d54-d612-4c4d-939a-ff2dabe65902/c249
 - ROME ROME SDS MEN'S KATANA AW FASEPrecio actual 472,99 €472,99 €/unidadVendido y enviado — 472,99 € — https://www.decathlon.es/es/p/mp/rome-sds-men-s-katana-aw-fase/e8d813b3-4df0-40da-b8f9-10f9b8bd3b4a/c1
 - ROME Fijaciones de snowboard Rome SDS Katana AW FASEPrecio actual 472,99 €Vendido y envi — 472,99 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-rome-sds-katana-aw-fase/ff970598-43b6-4386-8266-37014a9460f4/novar
+- BURTON Fijaciones de snowboard Burton Escapade EST negras para mujerPrecio actual  455,50 €Vendido y enviado por Sports Lab ES — 455,50 € — https://www.decathlon.es/es/p/mp/fijaciones-de-snowboard-burton-escapade-est-negras-para-mujer/5034a39d-8a1d-4d73-a021-91109bd6d071/c1
